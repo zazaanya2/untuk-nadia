@@ -3,7 +3,7 @@
 const CONFIG={
   wa:'',   // nomor WA kamu, format 628xxxxxxxxxx (kalau kosong, penerima memilih kontaknya sendiri)
   // template pesan WhatsApp (\n = baris baru). Naca tinggal tekan kirim.
-  pesan:'Halo Fachri! 👋\n\nSaya bersedia mengosongkan jadwal saya pada tanggal 18-20 Desember 😌\n\nJadi, kita ke Bandung kapan berangkatnya? Kabarin detailnya ya! 💛'
+  pesan:'Halo! 👋\n\nSaya bersedia mengosongkan jadwal saya 😌\n\nJadi Kabarin detailnya ya! 💛'
 };
 /* ======================== */
 const $=s=>document.querySelector(s),R=(a,b)=>a+Math.random()*(b-a),page=document.body.dataset.page;
